@@ -160,10 +160,3 @@ curl -X POST localhost:4000/chat/<chatId>/message/<messageId>/read -H 'Content-T
 curl -X POST localhost:4000/chat/<chatId>/lastseen -H 'Content-Type: application/json' \
   -d '{"userId":"<uuid-2>","messageId":"<messageId>"}'
 ```
-
-## Things I'd add next
-
-- Auth (JWT / Firebase Auth) — right now the acting user comes from the request body
-- Realtime delivery via Firestore listeners or websockets
-- Integration tests against Postgres + Firestore emulator
-- Rate limiting on message send
